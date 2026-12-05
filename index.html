@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Paws - Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1>🐾 Happy Paws</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="cart-btn" onclick="showCart()">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Everything Your Pet Needs!</h2>
+            <p>Love, care and happiness for your lovely pets.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Our Pet Shop</h2>
+        <p>
+            Welcome to Happy Paws! We provide quality pet food,
+            toys, accessories and grooming products for your
+            lovely pets. Your pet's happiness is our priority.
+        </p>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Our Categories</h2>
+        <div class="category-container">
+            <div class="category">🐶<h3>Dogs</h3></div>
+            <div class="category">🐱<h3>Cats</h3></div>
+            <div class="category">🐦<h3>Birds</h3></div>
+            <div class="category">🐠<h3>Fish</h3></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Popular Products</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=500" alt="Dog food">
+                <h3>Premium Dog Food</h3>
+                <p>₹599</p>
+                <button onclick="addToCart('Premium Dog Food',599)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=500" alt="Cat">
+                <h3>Cat Food</h3>
+                <p>₹399</p>
+                <button onclick="addToCart('Cat Food',399)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=500" alt="Pet toys">
+                <h3>Pet Toys</h3>
+                <p>₹199</p>
+                <button onclick="addToCart('Pet Toys',199)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=500" alt="Pet accessories">
+                <h3>Pet Accessories</h3>
+                <p>₹299</p>
+                <button onclick="addToCart('Pet Accessories',299)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service-card">
+                <h3>✂️ Pet Grooming</h3>
+                <p>Professional grooming and cleaning services.</p>
+            </div>
+            <div class="service-card">
+                <h3>🩺 Pet Care</h3>
+                <p>Basic care guidance for your lovely pets.</p>
+            </div>
+            <div class="service-card">
+                <h3>🚚 Home Delivery</h3>
+                <p>Get pet products delivered to your doorstep.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🐾 Happy Paws Pet Shop</h3>
+        <p>Love your pets. Care for your pets.</p>
+        <p>© 2026 Happy Paws. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
